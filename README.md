@@ -66,7 +66,7 @@ To link this MCP bridge to your Claude Desktop client, add the following configu
     "freecad-automation": {
       "command": "python3",
       "args": [
-        "/Users/george/P2026/GN3D_SEO_Github/freecad-mcp-agent-bridge/bridge.py"
+        "/path/to/your/freecad-mcp-agent-bridge/bridge.py"
       ],
       "env": {
         "FREECAD_SERVER_URL": "http://127.0.0.1:8000"
