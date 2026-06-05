@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - name: "GN3D Studio"
+    website: "https://gn3dstudio.com"
+title: "Model Context Protocol (MCP) Server for FreeCAD Automation"
+abstract: "A Python bridge implementing Anthropic's Model Context Protocol (MCP) to enable LLM agents to communicate programmatically with a running session of FreeCAD."
+version: 1.2.0
+date-released: 2026-06-05
+url: "https://github.com/gn3dstudio/freecad-mcp-agent-bridge"
+keywords:
+  - "model-context-protocol"
+  - "freecad"
+  - "cad-automation"
+  - "generative-design"
+  - "ai-agent"
+  - "fastmcp"
